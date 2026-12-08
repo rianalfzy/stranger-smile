@@ -1,4 +1,4 @@
-// Deterministic one-sentence entry for making a stranger smile.
+// Deterministic one-sentence entry for making a stranger smile, collaboratively.
 // No network, randomness, clock, or input is used; the line never changes.
 // Makes /output, then writes entry.txt as UTF-8.
 import { mkdirSync, writeFileSync } from "node:fs";
